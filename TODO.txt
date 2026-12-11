@@ -1,0 +1,7 @@
+- Kanto:
+  - Checar termos em inglês não-presentes no script:
+    - Nomes das regiões no mapa
+    - Termos de estados (SLP, PSN, PAR, BRN, FRZ, EXIT)
+    - Nomes de insígnias (BOULDERBADGE)
+- Hoenn:
+  - Concluir o port de textos do ORAS traduzido da E4T para o XML do Emerald
