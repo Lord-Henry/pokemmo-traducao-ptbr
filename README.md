@@ -8,6 +8,8 @@ Uma forma de amenizar isso é carregando o Pokémon Black com uma tradução PT-
 
 A ideia desse repo é tentar portar as traduções de Pokémon restantes para o PokéMMO, e manter persistido os arquivos XML de strings para serem carregados no PokéMMO, assim aplicando a localização para cada uma das regiões. Para mais informações, leia as seções abaixo, para cada uma das cinco regiões suportadas.
 
+Há opção de escolher entre nomes de itens/movimentos/naturezas/habilidades em português ou em inglês. O arquivo "Editados/dump_strings_pt-BR.xml" contém esses termos em português, enquanto que o "Editados/dump_strings_pt-BR_IMNA_ingles.xml" contém esses termos em inglês.
+
 ## Kanto (Pokémon FireRed)
 
 Para Kanto, a tradução usada foi [a do Breno, lançada em Abril de 2026](https://www.romhacking.net.br/index.php?topic=3337.0). Ela foi feita em cima da versão 1.1 das roms do FireRed/LeafGreen, sendo incompatível com o PokéMMO que só suporta a 1.0 do FireRed.
@@ -48,6 +50,7 @@ Embora eu não tenha jogado Unova no PokéMMO até o final, em tese é possível
 - Zambrakas: Traduções dos jogos Pokémon Emerald e Pokémon HeartGold, cobrindo as regiões de Johto e Hoenn.
 - Maldonny, Kosmus e Shokai: Tradução do Pokémon Platinum, cobrindo a região de Sinnoh.
 - Hareon, Kosmus, Kamikaze496, Hentai-san e FiLLiP: Tradução do Pokémon Black, cobrindo a região de Unova.
+- LookImDavid: Criação do XML opcional com nomes de itens/movimentos/naturezas/habilidades em inglês.
 
 # Como aplicar as traduções no PokéMMO
 
@@ -60,7 +63,10 @@ Tenha em mente também que as instruções podem variar com o tempo, em caso de 
 
 ## Windows / Linux
 
-1. Baixe todos os arquivos .xml da pasta "Editados", e copie-os para dentro de `PokeMMO\data\strings\`
+1. Baixe os arquivos .xml da pasta "Editados"
+2. Copie-os para dentro de `PokeMMO\data\strings\`, porém atentando-se para escolher apenas um dos arquivos de "dump_strings":
+  - Caso queira nomes de itens/movimentos/naturezas/habilidades em português, escolha o "dump_strings_pt-BR.xml".
+  - Caso queira nomes de itens/movimentos/naturezas/habilidades em inglês, escolha o "dump_strings_pt-BR_IMNA_ingles.xml".
 2. Reinicie o PokéMMO e verifique se os textos estão em português como esperado.
 
 ## Android / iOS
@@ -70,5 +76,7 @@ Em dispositivos Android ou iOS, as versões mais novas desse sistema operacional
 1. Baixe todos os arquivos .xml da pasta "Editados", e extraia-os para uma pasta comum do armazenamento do seu celular.
 2. Toque no ícone de menu do canto superior direito da tela, e selecione a opção "Gerenciar Client".
 3. Toque no botão "Importar Strings".
-4. Selecione e importe os arquivos .xml do item 2 **um por um**.
+4. Selecione e importe os arquivos .xml do item 2 **um por um**, porém atentando-se para escolher apenas um dos arquivos de "dump_strings":
+  - Caso queira nomes de itens/movimentos/naturezas/habilidades em português, escolha o "dump_strings_pt-BR.xml".
+  - Caso queira nomes de itens/movimentos/naturezas/habilidades em inglês, escolha o "dump_strings_pt-BR_IMNA_ingles.xml".
 5. Reinicie o PokéMMO e verifique se os textos estão em português como esperado.
