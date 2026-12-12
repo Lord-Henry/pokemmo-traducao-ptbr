@@ -65,8 +65,8 @@ Tenha em mente também que as instruções podem variar com o tempo, em caso de 
 
 1. Baixe os arquivos .xml da pasta "Editados"
 2. Copie-os para dentro de `PokeMMO\data\strings\`, porém atentando-se para escolher apenas um dos arquivos de "dump_strings":
-  - Caso queira nomes de itens/movimentos/naturezas/habilidades em português, escolha o "dump_strings_pt-BR.xml".
-  - Caso queira nomes de itens/movimentos/naturezas/habilidades em inglês, escolha o "dump_strings_pt-BR_IMNA_ingles.xml".
+    - Caso queira nomes de itens/movimentos/naturezas/habilidades em português, escolha o "dump_strings_pt-BR.xml".
+    - Caso queira nomes de itens/movimentos/naturezas/habilidades em inglês, escolha o "dump_strings_pt-BR_IMNA_ingles.xml".
 2. Reinicie o PokéMMO e verifique se os textos estão em português como esperado.
 
 ## Android / iOS
@@ -77,6 +77,6 @@ Em dispositivos Android ou iOS, as versões mais novas desse sistema operacional
 2. Toque no ícone de menu do canto superior direito da tela, e selecione a opção "Gerenciar Client".
 3. Toque no botão "Importar Strings".
 4. Selecione e importe os arquivos .xml do item 2 **um por um**, porém atentando-se para escolher apenas um dos arquivos de "dump_strings":
-  - Caso queira nomes de itens/movimentos/naturezas/habilidades em português, escolha o "dump_strings_pt-BR.xml".
-  - Caso queira nomes de itens/movimentos/naturezas/habilidades em inglês, escolha o "dump_strings_pt-BR_IMNA_ingles.xml".
+    - Caso queira nomes de itens/movimentos/naturezas/habilidades em português, escolha o "dump_strings_pt-BR.xml".
+    - Caso queira nomes de itens/movimentos/naturezas/habilidades em inglês, escolha o "dump_strings_pt-BR_IMNA_ingles.xml".
 5. Reinicie o PokéMMO e verifique se os textos estão em português como esperado.
