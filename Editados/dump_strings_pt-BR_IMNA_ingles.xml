@@ -6449,7 +6449,7 @@
     <string id="135226">Um item a ser segurado por Clamperl.\nUma presa que brilha como prata\nafiada. Ela aumenta o Ataque Esp..</string>
     <string id="135227">Um item a ser segurado por Clamperl.\nUma escama que brilha um rosa fraco,\nela aumenta a Defesa Esp.</string>
     <string id="135228">Quando é segurado por um {STRING_0}, aumenta sua chance de escapar de um {STRING_0} selvagem.</string>
-    <string id="135229">Um item para ser segurado por um {STRING_0}.\nO portador {STRING_0} é impedido de evoluir.\n\nSe segurado por um {STRING_0} enquanto breedando, o bebê vai sempre herdar a Natureza do portador.</string>
+    <string id="135229">Um item para ser segurado por um {STRING_0}.\nO portador {STRING_0} é impedido de evoluir.\n\nSe segurado por um {STRING_0} enquanto breedando, o filhote vai sempre herdar a Natureza do portador.</string>
     <string id="135230">Um item segurável por um Pokémon.\nO portador pode aguentar um potencial\nnocaute, deixando ele com apenas 1 PS.</string>
     <string id="135231">Um item que aumenta a quantidade de EXP ganho por um curto período de tempo.\n\n2.0x EXP ganho.\nSe acumula com outros bônus.\nConsumido após o uso.\nEfeitos duram 1 hora.</string>
     <string id="135232">Um item segurável por um Pokémon.\nUma lente que aumenta a taxa\nde Acerto Crítico do portador.</string>
@@ -6509,12 +6509,12 @@
     <string id="135286">Quando segurado por um {STRING_0}, causa moves de prisão usados pelo usuário sempre terem duração de 7 turnos.</string>
     <string id="135287">Um item para ser segurado por um {STRING_0}.\nSegurando este item a Velocidade será aumentada em 50% em batalha, porém só permite o uso do primeiro golpe selecionado.</string>
     <string id="135288">Um item para ser segurado por um {STRING_0}.\nInflige dano de 12.5% ao portador do seu HP máximo em cada turno.\n\nSe o portador é atingido por um golpe de contato o {STRING_245288} se agarrará ao oponente.\n\n{STRING_0} com a habilidade {STRING_210098} não tomam dano deste item.</string>
-    <string id="135289">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o bebê herdar o {STRING_0}'s IV Ataque.\n\nConsumido após o uso.</string>
-    <string id="135290">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o bebê herdar o {STRING_0}'s IV Defesa.\n\nEste item é consumido após o uso.</string>
-    <string id="135291">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o bebê herdar o {STRING_0}'s IV Atq.Esp.\n\nConsumido após o uso.</string>
-    <string id="135292">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o bebê herdar o {STRING_0}'s IV Def.Esp.\n\nEste item é consumido após o uso.</string>
-    <string id="135293">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o bebê herdar o {STRING_0}'s IV Velocidade.\n\nConsumido após o uso.</string>
-    <string id="135294">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o bebê herdar o {STRING_0}'s IV HP.\n\nConsumido após o uso.</string>
+    <string id="135289">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o filhote herdar o {STRING_0}'s IV Ataque.\n\nConsumido após o uso.</string>
+    <string id="135290">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o filhote herdar o {STRING_0}'s IV Defesa.\n\nEste item é consumido após o uso.</string>
+    <string id="135291">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o filhote herdar o {STRING_0}'s IV Atq.Esp.\n\nConsumido após o uso.</string>
+    <string id="135292">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o filhote herdar o {STRING_0}'s IV Def.Esp.\n\nEste item é consumido após o uso.</string>
+    <string id="135293">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o filhote herdar o {STRING_0}'s IV Velocidade.\n\nConsumido após o uso.</string>
+    <string id="135294">Um item para ser segurado por um {STRING_0} quando breedando.\nSegurar esse item vai fazer o filhote herdar o {STRING_0}'s IV HP.\n\nConsumido após o uso.</string>
     <string id="135295">Um item segurável por um Pokémon.\nPermite o portador trocar com um\nPokémon em espera na batalha.</string>
     <string id="135296">Um item segurável por um Pokémon.\nAumenta o poder de movimentos de roubo\nde PS, recuperando mais do portador.</string>
     <string id="135297">Um item para ser segurado por um {STRING_0}.\nSegurando este item o Atq.Esp. será aumentado em 50% em batalha, porém só permite o uso do primeiro golpe selecionado.</string>
