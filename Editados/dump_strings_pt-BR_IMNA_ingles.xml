@@ -5513,7 +5513,7 @@
     <string id="120145">Um jato de incontáveis bolhas é disparado\nno Pokémon adversário. Isso também pode\ndiminuir a velocidade do alvo.</string>
     <string id="120146">O alvo é atingido com socos dados\nritmicamente. Isso também pode\no deixar confuso.</string>
     <string id="120147">O usuário espalha rajadas de esporos\nque induzem sono ao alvo.</string>
-    <string id="120148">O usuário pisca uma luz brilhante\nque reduz a Precisão do alvo.</string>
+    <string id="120148">O usuário pisca uma luz brilhante\nque reduz a Precisão do alvo. Também\npode ser usado para iluminar cavernas.</string>
     <string id="120149">O alvo é atacado com uma estranha\nonda psíquica.\nO ataque varia de intensidade.</string>
     <string id="120150">O usuário apenas espirra água ao seu\nredor sem efeito algum...</string>
     <string id="120151">O usuário altera sua estrutura celular\npara se liquefazer, aumentando bruscamente\no seu atributo de Defesa.</string>
@@ -11880,12 +11880,12 @@
     <string id="965876">O usuário levanta vôo e ataca o alvo no\npróximo turno. Também pode ser utilizado\npara voar para cidades conhecidas.</string>
     <string id="965877">O usuário ataca com tudo, inundando os\narredores com uma onda gigante. Também\npode ser usado para atravessar a água.</string>
     <string id="965878">O alvo é atingido com um soco dado com\no máximo de força. Também pode ser usado\npara mover rochas pesadas.</string>
-    <string id="965879">O usuário pisca uma luz brilhante\nque reduz a Precisão do alvo.</string>
+    <string id="965879">O usuário pisca uma luz brilhante\nque reduz a Precisão do alvo. Também\npode ser usado para iluminar cavernas.</string>
     <string id="965880">O usuário ataca com um soco. Pode\nprejudicar a Def. do alvo. Também\npode quebrar pedras fora de batalha.</string>
     <string id="965881">O usuário investe no alvo e pode fazê-lo\nhesitar. Isso também pode ser usado para\nsubir cachoeiras.</string>
     <string id="965882">Mergulhando no primeiro turno,\no usuário emerge e ataca no próximo turno.</string>
     <string id="966833">O usuário ataca com um soco. Pode\nprejudicar a Def. do alvo. Também\npode quebrar pedras fora de batalha.</string>
-    <string id="966834">O usuário pisca uma luz brilhante\nque reduz a Precisão do alvo.</string>
+    <string id="966834">O usuário pisca uma luz brilhante\nque reduz a Precisão do alvo. Também\npode ser usado para iluminar cavernas.</string>
     <string id="967136">O usuário foca sua mente antes de lançar um soco.\nEsse movimento falhará caso o usuário seja\natingido antes de executar o movimento.</string>
     <string id="967137">O usuário ataca o alvo com uma\npulsante explosão de água.\nTalvez isso confunda o alvo.</string>
     <string id="967138">O usuário atira sementes com grande força\nno alvo de duas a cinco vezes seguidas.</string>
@@ -12138,7 +12138,7 @@
     <string id="970930">O usuário se vinga por um aliado desmaiado.\nSe um aliado desmaiou no turno anterior,\neste movimento ficará mais poderoso.</string>
     <string id="970931">O usuário investe no alvo usando\nabsolutamente todo o seu poder. O usuário\nnão poderá se mover no próximo turno.</string>
     <string id="970932">O usuário lustra seu corpo para reduzir\narrasto. Isso pode aumentar\nbruscamente a Velocidade.</string>
-    <string id="970933">O usuário pisca uma luz brilhante\nque reduz a Precisão do alvo.</string>
+    <string id="970933">O usuário pisca uma luz brilhante\nque reduz a Precisão do alvo. Também\npode ser usado para iluminar cavernas.</string>
     <string id="970934">O usuário apunhala o alvo com\npedras afiadas por trás.\nGolpes críticos acertam mais facilmente.</string>
     <string id="970935">Depois de fazer o seu ataque, o usuário\ncorre de volta para trocar de lugar com\num Pokémon da equipe na espera.</string>
     <string id="970936">O usuário lança um choque\nelétrico fraco que pode paralisar o alvo.</string>
@@ -12239,7 +12239,7 @@
     <string id="971930">O usuário se vinga por um aliado desmaiado.\nSe um aliado desmaiou no turno anterior,\neste movimento ficará mais poderoso.</string>
     <string id="971931">O usuário investe no alvo usando\nabsolutamente todo o seu poder. O usuário\nnão poderá se mover no próximo turno.</string>
     <string id="971932">O usuário lustra seu corpo para reduzir\narrasto. Isso pode aumentar\nbruscamente a Velocidade.</string>
-    <string id="971933">O usuário pisca uma luz brilhante\nque reduz a Precisão do alvo.</string>
+    <string id="971933">O usuário pisca uma luz brilhante\nque reduz a Precisão do alvo. Também\npode ser usado para iluminar cavernas.</string>
     <string id="971934">O usuário apunhala o alvo com\npedras afiadas por trás.\nGolpes críticos acertam mais facilmente.</string>
     <string id="971935">Depois de fazer o seu ataque, o usuário\ncorre de volta para trocar de lugar com\num Pokémon da equipe na espera.</string>
     <string id="971936">O usuário lança um choque\nelétrico fraco que pode paralisar o alvo.</string>
